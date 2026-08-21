@@ -1,0 +1,300 @@
+/* =====================================================
+   TRILHA — Desenvolvimento Pessoal
+   Estilos principais
+   ===================================================== */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Arial, sans-serif;
+  background: #0b0d12;
+  color: #f5f7fb;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 980px;
+  margin: auto;
+  padding: 28px 18px 60px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.badge {
+  font-size: 12px;
+  color: #aeb7c8;
+  background: #151922;
+  border: 1px solid #252b38;
+  padding: 7px 12px;
+  border-radius: 999px;
+}
+
+.progress {
+  height: 7px;
+  background: #191e28;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  transition: 0.35s;
+}
+
+.card {
+  background: #11151d;
+  border: 1px solid #252b37;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 20px 60px #0005;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 28px 0 10px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: #c4b5fd;
+}
+
+.sub {
+  color: #9da7b8;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+/* Options / Cards */
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.option { position: relative; }
+
+.option input {
+  position: absolute;
+  opacity: 0;
+}
+
+.option label {
+  display: flex;
+  align-items: center;
+  min-height: 70px;
+  padding: 15px;
+  border: 1px solid #2a303d;
+  border-radius: 16px;
+  background: #151a23;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 650;
+  font-size: 15px;
+}
+
+.option label:hover {
+  border-color: #65718a;
+  transform: translateY(-1px);
+}
+
+.option input:checked + label {
+  border-color: #8b5cf6;
+  background: #211936;
+  box-shadow: 0 0 0 2px #8b5cf633;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 0;
+  border-radius: 13px;
+  padding: 13px 20px;
+  font-weight: 800;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.primary {
+  background: #8b5cf6;
+  color: white;
+}
+
+.secondary {
+  background: #1a202b;
+  color: #dce2ed;
+}
+
+/* Result */
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.stat {
+  background: #171c26;
+  border: 1px solid #29303d;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.stat small {
+  color: #8f9bad;
+  font-size: 12px;
+  display: block;
+}
+
+.stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.box {
+  margin: 28px 0 10px;
+  padding: 22px;
+  background: #0f131a;
+  border: 1px solid #2a3140;
+  border-radius: 20px;
+}
+
+.box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.box-tag {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #211936;
+  color: #c4b5fd;
+  border: 1px solid #3b2d5c;
+}
+
+.book {
+  padding: 14px 16px;
+  background: #171c26;
+  border: 1px solid #29303d;
+  border-radius: 14px;
+  margin: 8px 0;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.book .num {
+  min-width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #211936;
+  color: #c4b5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.book b {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 15px;
+}
+
+.book span {
+  color: #9da7b8;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.book .score {
+  font-size: 11px;
+  color: #7c6aef;
+  margin-top: 4px;
+}
+
+.profile-box {
+  background: linear-gradient(135deg, #1a1329, #11151d);
+  border: 1px solid #3b2d5c;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #1a202b;
+  border: 1px solid #2f3747;
+  color: #c5cddb;
+}
+
+.algo-info {
+  background: #141822;
+  border: 1px solid #2a3140;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin: 16px 0;
+  font-size: 13px;
+  color: #9da7b8;
+  line-height: 1.5;
+}
+
+.mini {
+  font-size: 13px;
+  color: #8791a2;
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 26px; }
+  .card { padding: 20px; }
+  .options { grid-template-columns: 1fr; }
+}
